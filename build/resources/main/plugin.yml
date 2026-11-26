@@ -1,0 +1,9 @@
+name: sleep-spell-plugin
+description: Stops players from sleeping through the night unless they type a specific message into chat
+version: '1.0-SNAPSHOT'
+
+main: com.carrben.sleepSpellPlugin.SleepSpellPlugin
+api-version: '26.3'
+load: STARTUP
+
+authors: [ Carrick De Min ]

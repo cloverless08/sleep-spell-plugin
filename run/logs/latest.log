@@ -1,0 +1,60 @@
+[17:17:57] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.0.2+1-LTS; Microsoft Microsoft-15780114) on Linux 7.3.5-arch1-1 (amd64)
+[17:17:57] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-262-main@827eeeb (2026-11-24T16:43:43Z) for Minecraft 26.3
+[17:17:57] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[17:17:57] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[17:17:57] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - sleep-spell-plugin (1.0-SNAPSHOT)
+[17:17:58] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[17:17:59] [ServerMain/WARN]: You have used the Paper command line EULA agreement flag.
+[17:17:59] [ServerMain/WARN]: By using this setting you are indicating your agreement to Mojang's EULA (https://aka.ms/MinecraftEULA).
+[17:17:59] [ServerMain/WARN]: If you do not agree to the above EULA please stop your server and remove this flag immediately.
+[17:17:59] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[17:17:59] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 207.5ms
+[17:17:59] [Worker-Main-3/INFO]: Loaded 1866 advancements
+[17:17:59] [Server thread/INFO]: Starting minecraft server version 26.3
+[17:17:59] [Server thread/INFO]: Loading properties
+[17:17:59] [Server thread/INFO]: This server is running Paper version 26.3-262-main@827eeeb (2026-11-24T16:43:43Z) (Implementing API version 26.3.build.262-stable)
+[17:18:00] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[17:18:00] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[17:18:00] [Server thread/INFO]: Using 4 threads for Netty based IO
+[17:18:00] [Server thread/INFO]: [MoonriseCommon] Paper is using 4 worker threads, 1 I/O threads
+[17:18:00] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
+[17:18:00] [Server thread/INFO]: Default game type: SURVIVAL
+[17:18:00] [Server thread/INFO]: Generating keypair
+[17:18:00] [Server thread/INFO]: Starting Minecraft server on *:25565
+[17:18:00] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[17:18:00] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[17:18:00] [Server thread/INFO]: [sleep-spell-plugin] Loading server plugin sleep-spell-plugin v1.0-SNAPSHOT
+[17:18:00] [Server thread/INFO]: [sleep-spell-plugin] Enabling sleep-spell-plugin v1.0-SNAPSHOT
+[17:18:00] [Server thread/INFO]: [sleep-spell-plugin] [STDOUT] Sleep Spell Plugin Initialized
+[17:18:00] [Server thread/WARN]: Nag author(s): '[Carrick De Min]' of 'sleep-spell-plugin v1.0-SNAPSHOT' about their usage of System.out/err.print. Please use your plugin's logger instead (JavaPlugin#getLogger).
+[17:18:00] [Server thread/INFO]: Preparing level "world"
+[17:18:00] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[17:18:00] [Server thread/INFO]: Prepared spawn area in 1 ms
+[17:18:00] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[17:18:00] [Server thread/INFO]: Prepared spawn area in 0 ms
+[17:18:00] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[17:18:00] [Server thread/INFO]: Prepared spawn area in 0 ms
+[17:18:00] [Server thread/INFO]: Done preparing level "world" (0.237s)
+[17:18:00] [Server thread/INFO]: [spark] Starting background profiler...
+[17:18:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:18:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[17:18:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[17:18:00] [Server thread/INFO]: Running delayed init tasks
+[17:18:00] [Server thread/INFO]: Done (4.323s)! For help, type "help"
+[17:18:05] [User Authenticator #0/INFO]: UUID of player _NoLeafClover is efc0d7ec-10ea-403d-84a3-c8818509df05
+[17:18:06] [Server thread/INFO]: [sleep-spell-plugin] [STDOUT] _NoLeafClover
+[17:18:06] [Server thread/INFO]: System chat: _NoLeafClover joined the game
+[17:18:06] [Server thread/INFO]: _NoLeafClover[/127.0.0.1:51204] logged in with entity id 87 at ([minecraft:overworld]47.96836445110955, 117.0, -22.852584192793323)
+[17:18:28] [Server thread/INFO]: Villager Villager['Villager'/172, uuid='f172e620-2ec5-4d26-abbd-c39d9c36133a', l='ServerLevel[world]', x=170.48, y=121.00, z=50.49, cpos=[10, 3], tl=360, v=true] died, message: 'Villager froze to death'
+[17:18:40] [Server thread/INFO]: _NoLeafClover issued server command: /tell _NoLeafClover nigga
+[17:18:40] [Server thread/WARN]: Failed to update secure chat state for _NoLeafClover: 'Chat disabled due to missing profile public key. Please try reconnecting.'
+[17:18:40] [Server thread/INFO]: _NoLeafClover issued server command: /tell _NoLeafClover nigga
+[17:18:40] [Server thread/WARN]: Failed to update secure chat state for _NoLeafClover: 'Chat disabled due to missing profile public key. Please try reconnecting.'
+[17:18:47] [Server thread/INFO]: _NoLeafClover lost connection: Disconnected
+[17:18:47] [Server thread/INFO]: System chat: _NoLeafClover left the game
+[17:18:49] [User Authenticator #1/INFO]: UUID of player _NoLeafClover is efc0d7ec-10ea-403d-84a3-c8818509df05
+[17:18:49] [Server thread/INFO]: [sleep-spell-plugin] [STDOUT] _NoLeafClover
+[17:18:49] [Server thread/INFO]: System chat: _NoLeafClover joined the game
+[17:18:49] [Server thread/INFO]: _NoLeafClover[/127.0.0.1:55130] logged in with entity id 418 at ([minecraft:overworld]24.790308697943352, 114.0, -6.311847097543449)
+[17:19:19] [Server thread/INFO]: Villager Villager['Villager'/189, uuid='a700d9d4-96ea-4362-a12b-779f890d537b', l='ServerLevel[world]', x=178.70, y=128.63, z=42.50, cpos=[11, 2], tl=1360, v=true] died, message: 'Villager froze to death'
