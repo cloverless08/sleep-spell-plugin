@@ -11,13 +11,16 @@ public final class SleepSpellPlugin extends JavaPlugin {
 
     @Override
     public void onEnable() {
+
         // Plugin startup logic
         System.out.println("Sleep Spell Plugin Initialized");
         getServer().getPluginManager().registerEvents(new ConnectionListener(), this);
 
+
         for (World world : Bukkit.getWorlds()) {
             world.setGameRule(GameRules.PLAYERS_SLEEPING_PERCENTAGE, 101);
         }
+
     }
 
     @Override
