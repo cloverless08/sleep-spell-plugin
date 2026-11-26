@@ -3,6 +3,7 @@ package com.carrben.sleepSpellPlugin.listeners;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
+import org.bukkit.event.player.PlayerBedEnterEvent;
 import org.bukkit.event.player.PlayerJoinEvent;
 
 public class ConnectionListener implements Listener {
@@ -20,6 +21,10 @@ public class ConnectionListener implements Listener {
 //            System.out.println(playerName);
 //            System.out.println("yes bro");
 //        }
+    }
+
+    public void onSleep(PlayerBedEnterEvent event) {
+
     }
 
 }
