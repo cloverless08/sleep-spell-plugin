@@ -10,6 +10,8 @@ import org.bukkit.event.player.PlayerBedLeaveEvent;
 
 public class BedListener implements Listener {
 
+    boolean playerInBed = false;
+
     @EventHandler
     public void onBedEnter(PlayerBedEnterEvent event) {
         // Check if the player will actually succeed in entering the bed
@@ -20,13 +22,18 @@ public class BedListener implements Listener {
 
         Player player = event.getPlayer();
         Block bed = event.getBed();
-        player.sendMessage("You entered a bed at " + bed.getLocation());
+        playerInBed = true;
+        while (playerInBed == true) {
+            player.sendMessage("sleepy boy");
+        }
     }
 
     @EventHandler
     public void onBedLeave(PlayerBedLeaveEvent event) {
         Player player = event.getPlayer();
         Block bed = event.getBed();
+
+        playerInBed = false;
         player.sendMessage("You left a bed at " + bed.getLocation());
     }
 }
