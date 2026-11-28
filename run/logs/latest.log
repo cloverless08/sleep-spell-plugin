@@ -404,3 +404,32 @@ java.lang.OutOfMemoryError: Java heap space
 [23:23:45] [Paper Common Worker #1/ERROR]: [ca.spottedleaf.concurrentutil.executor.thread.BalancedPrioritisedThreadPool] Exception thrown from thread 'Paper Common Worker #1
 java.lang.OutOfMemoryError: Java heap space
 [23:23:45] [HttpClient-1-SelectorManager/WARN]: Exception in thread "HttpClient-1-SelectorManager" java.lang.OutOfMemoryError: Java heap space
+[23:24:15] [Paper Common Worker #1/ERROR]: [ca.spottedleaf.concurrentutil.executor.thread.BalancedPrioritisedThreadPool] Exception thrown from thread 'Paper Common Worker #1
+java.lang.OutOfMemoryError: Java heap space
+[23:24:15] [Paper Common Worker #0/ERROR]: [MoonriseCommon] Uncaught exception in thread Paper Common Worker #0
+java.lang.OutOfMemoryError: Java heap space
+[23:24:15] [Paper Common Worker #2/ERROR]: [MoonriseCommon] Uncaught exception in thread Paper Common Worker #2
+java.lang.OutOfMemoryError: Java heap space
+[23:24:15] [Server thread/ERROR]: Negative index in crash report handler (0/8)
+[23:24:15] [spark-monitoring-1-thread-4/ERROR]: [STDERR] [me.lucko.spark.paper.common.util.log.Logger$1] Uncaught exception thrown in thread spark-monitoring-1-thread-4
+[23:24:15] [spark-monitoring-1-thread-4/WARN]: java.lang.OutOfMemoryError: Java heap space
+[23:24:15] [spark-monitoring-1-thread-1/ERROR]: [STDERR] [me.lucko.spark.paper.common.util.log.Logger$1] Uncaught exception thrown in thread spark-monitoring-1-thread-1
+[23:24:15] [spark-monitoring-1-thread-1/WARN]: java.lang.OutOfMemoryError: Java heap space
+[23:24:15] [Paper Common Worker #1/ERROR]: [ca.spottedleaf.moonrise.patches.chunk_system.scheduling.task.ChunkLoadTask] Failed to parse chunk data for task: GenericDataLoadTask{class: ca.spottedleaf.moonrise.patches.chunk_system.scheduling.task.ChunkLoadTask$ChunkDataLoadTask, world: minecraft:overworld, chunk: (12,-9), hashcode: 1564744112, priority: NORMAL, type: CHUNK_DATA}, chunk data will be lost
+java.lang.OutOfMemoryError: Java heap space
+[23:24:15] [spark-monitoring-1-thread-3/ERROR]: [STDERR] [me.lucko.spark.paper.common.util.log.Logger$1] Uncaught exception thrown in thread spark-monitoring-1-thread-3
+[23:24:15] [spark-monitoring-1-thread-3/WARN]: java.lang.OutOfMemoryError: Java heap space
+[23:24:15] [spark-async-sampler-worker-2-thread-1/WARN]: [spark] Exception occurred while rotating profiler job
+java.lang.IllegalStateException: Shutdown in progress
+	at java.base/java.io.DeleteOnExitHook.add(DeleteOnExitHook.java:61) ~[?:?]
+	at java.base/java.io.File.deleteOnExit(File.java:1001) ~[?:?]
+	at me.lucko.spark.paper.common.util.TemporaryFiles.register(TemporaryFiles.java:84) ~[spark-paper-1.10.191.jar:?]
+	at me.lucko.spark.paper.common.util.TemporaryFiles.create(TemporaryFiles.java:80) ~[spark-paper-1.10.191.jar:?]
+	at me.lucko.spark.paper.common.sampler.async.AsyncProfilerJob.start(AsyncProfilerJob.java:143) ~[spark-paper-1.10.191.jar:?]
+	at me.lucko.spark.paper.common.sampler.async.AsyncSampler.rotateProfilerJob(AsyncSampler.java:145) ~[spark-paper-1.10.191.jar:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:369) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:310) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
