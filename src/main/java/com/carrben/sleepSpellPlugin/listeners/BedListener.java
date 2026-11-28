@@ -23,9 +23,9 @@ public class BedListener implements Listener {
         Player player = event.getPlayer();
         Block bed = event.getBed();
         playerInBed = true;
-        while (playerInBed == true) {
-            player.sendMessage("sleepy boy");
-        }
+//        while (playerInBed == true) {
+//            player.sendMessage("sleepy boy");
+//        }
     }
 
     @EventHandler
