@@ -12,11 +12,10 @@ public class ChatListener implements Listener {
     public void onPlayerChat(AsyncChatEvent event) {
         Player player = event.getPlayer();
 
-        // Convert the Adventure Component to a plain String
         String message = PlainTextComponentSerializer.plainText().serialize(event.message());
 
-        if (message.equalsIgnoreCase("hello")) {
-            player.sendMessage("Hi there!");
+        if (message.equalsIgnoreCase("dasdasd aw")) {
+            player.sendMessage("cast a spell dude");
         }
     }
 }

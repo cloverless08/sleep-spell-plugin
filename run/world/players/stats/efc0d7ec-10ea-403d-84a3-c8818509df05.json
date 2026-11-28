@@ -1,44 +1,5 @@
 {
   "stats": {
-    "minecraft:mined": {
-      "minecraft:short_grass": 3,
-      "minecraft:tall_grass": 3,
-      "minecraft:oak_leaves": 5,
-      "minecraft:crafting_table": 2,
-      "minecraft:oak_log": 10,
-      "minecraft:stone": 32
-    },
-    "minecraft:used": {
-      "minecraft:stone_axe": 14,
-      "minecraft:stone_sword": 9,
-      "minecraft:crafting_table": 2,
-      "minecraft:wooden_pickaxe": 19,
-      "minecraft:furnace": 1,
-      "minecraft:cooked_porkchop": 1,
-      "minecraft:white_bed": 2,
-      "minecraft:stone_pickaxe": 13
-    },
-    "minecraft:custom": {
-      "minecraft:interact_with_crafting_table": 3,
-      "minecraft:time_since_rest": 0,
-      "minecraft:walk_one_cm": 8864,
-      "minecraft:leave_game": 11,
-      "minecraft:mob_kills": 6,
-      "minecraft:damage_taken": 110,
-      "minecraft:play_time": 12249,
-      "minecraft:damage_dealt": 600,
-      "minecraft:jump": 154,
-      "minecraft:time_since_death": 12249,
-      "minecraft:drop": 3,
-      "minecraft:interact_with_furnace": 3,
-      "minecraft:sprint_one_cm": 17330,
-      "minecraft:sleep_in_bed": 3,
-      "minecraft:fall_one_cm": 5925,
-      "minecraft:total_world_time": 12249,
-      "minecraft:fly_one_cm": 26520,
-      "minecraft:crouch_one_cm": 1311,
-      "minecraft:sneak_time": 402
-    },
     "minecraft:crafted": {
       "minecraft:furnace": 1,
       "minecraft:stone_sword": 1,
@@ -53,11 +14,55 @@
       "minecraft:crafting_table": 1
     },
     "minecraft:killed": {
+      "minecraft:skeleton": 3,
+      "minecraft:rabbit": 1,
       "minecraft:pig": 4,
-      "minecraft:cow": 2
+      "minecraft:cow": 3
+    },
+    "minecraft:used": {
+      "minecraft:stone_axe": 21,
+      "minecraft:stone_sword": 9,
+      "minecraft:crafting_table": 2,
+      "minecraft:wooden_pickaxe": 19,
+      "minecraft:furnace": 1,
+      "minecraft:cooked_porkchop": 1,
+      "minecraft:white_bed": 4,
+      "minecraft:stone_pickaxe": 13
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 3,
+      "minecraft:tall_grass": 3,
+      "minecraft:oak_leaves": 5,
+      "minecraft:crafting_table": 2,
+      "minecraft:oak_log": 10,
+      "minecraft:stone": 32
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 3,
+      "minecraft:time_since_rest": 274,
+      "minecraft:walk_one_cm": 10855,
+      "minecraft:leave_game": 13,
+      "minecraft:mob_kills": 11,
+      "minecraft:damage_taken": 110,
+      "minecraft:play_time": 13915,
+      "minecraft:damage_dealt": 1050,
+      "minecraft:jump": 210,
+      "minecraft:time_since_death": 13915,
+      "minecraft:drop": 7,
+      "minecraft:interact_with_furnace": 3,
+      "minecraft:sprint_one_cm": 23665,
+      "minecraft:sleep_in_bed": 5,
+      "minecraft:fall_one_cm": 5925,
+      "minecraft:total_world_time": 13915,
+      "minecraft:fly_one_cm": 42254,
+      "minecraft:crouch_one_cm": 1311,
+      "minecraft:sneak_time": 402
     },
     "minecraft:dropped": {
-      "minecraft:wheat_seeds": 3
+      "minecraft:arrow": 2,
+      "minecraft:wheat_seeds": 3,
+      "minecraft:bone": 1,
+      "minecraft:beef": 1
     },
     "minecraft:picked_up": {
       "minecraft:porkchop": 7,
@@ -66,7 +71,9 @@
       "minecraft:wheat_seeds": 3,
       "minecraft:leather": 4,
       "minecraft:crafting_table": 2,
-      "minecraft:beef": 5
+      "minecraft:bone": 3,
+      "minecraft:arrow": 2,
+      "minecraft:beef": 6
     }
   },
   "DataVersion": 5023
