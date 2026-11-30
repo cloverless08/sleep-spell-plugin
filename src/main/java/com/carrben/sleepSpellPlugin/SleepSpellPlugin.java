@@ -26,7 +26,7 @@ import java.util.UUID;
 public final class SleepSpellPlugin extends JavaPlugin implements Listener {
 
     private static final String PHRASE = "dasdasd aw";
-    private static final long FALLBACK_TICKS = 20L * 10; // 10 seconds
+    private static final long FALLBACK_TICKS = 20L * 15; // 10 seconds
 
     // one timer per sleeping player
     private final Map<UUID, BukkitTask> fallbackTimers = new HashMap<>();
@@ -61,7 +61,7 @@ public final class SleepSpellPlugin extends JavaPlugin implements Listener {
             fallbackTimers.remove(player.getUniqueId());
             if (!player.isOnline() || !player.isSleeping()) return;
             skipNight(player.getWorld());
-            Bukkit.broadcast(Component.text("The night passes..."));
+            Bukkit.broadcast(Component.text("the gods are displeased..."));
         }, FALLBACK_TICKS);
 
         fallbackTimers.put(player.getUniqueId(), task);
@@ -89,7 +89,7 @@ public final class SleepSpellPlugin extends JavaPlugin implements Listener {
         Bukkit.getScheduler().runTask(this, () -> {
             if (!player.isOnline() || !player.isSleeping()) return;
             skipNight(player.getWorld());
-            Bukkit.broadcast(Component.text(player.getName() + " skipped the night."));
+            Bukkit.broadcast(Component.text(player.getName() + " appeased the gods"));
         });
     }
 

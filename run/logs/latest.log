@@ -1,53 +1,85 @@
-[15:37:01] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.0.2+1-LTS; Microsoft Microsoft-15780114) on Linux 7.3.6-arch1-1 (amd64)
-[15:37:01] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-272-main@d749869 (2026-11-30T18:38:48Z) for Minecraft 26.3
-[15:37:01] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[15:37:01] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
-[15:37:01] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+[15:41:07] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.0.2+1-LTS; Microsoft Microsoft-15780114) on Linux 7.3.6-arch1-1 (amd64)
+[15:41:07] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-272-main@d749869 (2026-11-30T18:38:48Z) for Minecraft 26.3
+[15:41:07] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[15:41:07] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[15:41:07] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
  - sleep-spell-plugin (1.0-SNAPSHOT)
-[15:37:03] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
-[15:37:03] [ServerMain/WARN]: You have used the Paper command line EULA agreement flag.
-[15:37:03] [ServerMain/WARN]: By using this setting you are indicating your agreement to Mojang's EULA (https://aka.ms/MinecraftEULA).
-[15:37:03] [ServerMain/WARN]: If you do not agree to the above EULA please stop your server and remove this flag immediately.
-[15:37:03] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[15:37:04] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 212.8ms
-[15:37:04] [Worker-Main-1/INFO]: Loaded 1866 advancements
-[15:37:05] [Server thread/INFO]: Starting minecraft server version 26.3
-[15:37:05] [Server thread/INFO]: Loading properties
-[15:37:05] [Server thread/INFO]: This server is running Paper version 26.3-272-main@d749869 (2026-11-30T18:38:48Z) (Implementing API version 26.3.build.272-stable)
-[15:37:05] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[15:37:05] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[15:37:05] [Server thread/INFO]: Using 4 threads for Netty based IO
-[15:37:05] [Server thread/INFO]: [MoonriseCommon] Paper is using 4 worker threads, 1 I/O threads
-[15:37:05] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
-[15:37:05] [Server thread/INFO]: Default game type: SURVIVAL
-[15:37:05] [Server thread/INFO]: Generating keypair
-[15:37:05] [Server thread/INFO]: Starting Minecraft server on *:25565
-[15:37:05] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
-[15:37:05] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
-[15:37:05] [Server thread/INFO]: [sleep-spell-plugin] Loading server plugin sleep-spell-plugin v1.0-SNAPSHOT
-[15:37:05] [Server thread/INFO]: [sleep-spell-plugin] Enabling sleep-spell-plugin v1.0-SNAPSHOT
-[15:37:05] [Server thread/INFO]: [sleep-spell-plugin] [STDOUT] Sleep Spell Plugin Initialized
-[15:37:05] [Server thread/WARN]: Nag author(s): '[Carrick De Min]' of 'sleep-spell-plugin v1.0-SNAPSHOT' about their usage of System.out/err.print. Please use your plugin's logger instead (JavaPlugin#getLogger).
-[15:37:05] [Server thread/INFO]: Preparing level "world"
-[15:37:05] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
-[15:37:05] [Server thread/INFO]: Prepared spawn area in 1 ms
-[15:37:05] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
-[15:37:05] [Server thread/INFO]: Prepared spawn area in 0 ms
-[15:37:05] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
-[15:37:05] [Server thread/INFO]: Prepared spawn area in 0 ms
-[15:37:05] [Server thread/INFO]: Done preparing level "world" (0.252s)
-[15:37:05] [Server thread/INFO]: [spark] Starting background profiler...
-[15:37:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[15:37:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[15:37:06] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[15:37:06] [Server thread/INFO]: Running delayed init tasks
-[15:37:06] [Server thread/INFO]: Done (4.999s)! For help, type "help"
-[15:37:13] [User Authenticator #0/INFO]: UUID of player _NoLeafClover is efc0d7ec-10ea-403d-84a3-c8818509df05
-[15:37:14] [Server thread/INFO]: System chat: _NoLeafClover joined the game
-[15:37:14] [Server thread/INFO]: _NoLeafClover[/127.0.0.1:46840] logged in with entity id 70 at ([minecraft:overworld]58.651987264453226, 126.0, -28.62167972503402)
-[15:37:17] [Server thread/INFO]: _NoLeafClover issued server command: /time set night
-[15:37:17] [Server thread/INFO]: System chat: [_NoLeafClover: Set minecraft:overworld to time marker minecraft:night]
-[15:37:28] [Async Chat Thread - #1/INFO]: <_NoLeafClover> asd
-[15:37:31] [Async Chat Thread - #1/INFO]: <_NoLeafClover> dasdasd aw
-[15:37:31] [Server thread/INFO]: _NoLeafClover skipped the night.
-[15:37:42] [Server thread/INFO]: _NoLeafClover lost connection: Disconnected
+[15:41:09] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[15:41:09] [ServerMain/WARN]: You have used the Paper command line EULA agreement flag.
+[15:41:09] [ServerMain/WARN]: By using this setting you are indicating your agreement to Mojang's EULA (https://aka.ms/MinecraftEULA).
+[15:41:09] [ServerMain/WARN]: If you do not agree to the above EULA please stop your server and remove this flag immediately.
+[15:41:09] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[15:41:09] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 224.5ms
+[15:41:10] [Worker-Main-3/INFO]: Loaded 1866 advancements
+[15:41:10] [Server thread/INFO]: Starting minecraft server version 26.3
+[15:41:10] [Server thread/INFO]: Loading properties
+[15:41:10] [Server thread/INFO]: This server is running Paper version 26.3-272-main@d749869 (2026-11-30T18:38:48Z) (Implementing API version 26.3.build.272-stable)
+[15:41:10] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[15:41:10] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[15:41:10] [Server thread/INFO]: Using 4 threads for Netty based IO
+[15:41:10] [Server thread/INFO]: [MoonriseCommon] Paper is using 4 worker threads, 1 I/O threads
+[15:41:10] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
+[15:41:10] [Server thread/INFO]: Default game type: SURVIVAL
+[15:41:10] [Server thread/INFO]: Generating keypair
+[15:41:10] [Server thread/INFO]: Starting Minecraft server on *:25565
+[15:41:10] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[15:41:10] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[15:41:11] [Server thread/INFO]: [sleep-spell-plugin] Loading server plugin sleep-spell-plugin v1.0-SNAPSHOT
+[15:41:11] [Server thread/INFO]: [sleep-spell-plugin] Enabling sleep-spell-plugin v1.0-SNAPSHOT
+[15:41:11] [Server thread/INFO]: [sleep-spell-plugin] Sleep Spell Plugin Initialized
+[15:41:11] [Server thread/INFO]: Preparing level "world"
+[15:41:11] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[15:41:11] [Server thread/INFO]: Preparing spawn area: 100%
+[15:41:11] [Server thread/INFO]: Prepared spawn area in 1 ms
+[15:41:11] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[15:41:11] [Server thread/INFO]: Prepared spawn area in 0 ms
+[15:41:11] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[15:41:11] [Server thread/INFO]: Prepared spawn area in 0 ms
+[15:41:11] [Server thread/INFO]: Done preparing level "world" (0.255s)
+[15:41:11] [Server thread/INFO]: [spark] Starting background profiler...
+[15:41:11] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[15:41:11] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[15:41:11] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[15:41:11] [Server thread/INFO]: Running delayed init tasks
+[15:41:11] [Server thread/INFO]: Done (4.907s)! For help, type "help"
+[15:41:16] [User Authenticator #0/INFO]: UUID of player _NoLeafClover is efc0d7ec-10ea-403d-84a3-c8818509df05
+[15:41:16] [Server thread/INFO]: System chat: _NoLeafClover joined the game
+[15:41:16] [Server thread/INFO]: _NoLeafClover[/127.0.0.1:54106] logged in with entity id 73 at ([minecraft:overworld]46.5, 117.0, -23.5)
+[15:41:19] [Server thread/INFO]: _NoLeafClover issued server command: /time set night
+[15:41:19] [Server thread/INFO]: System chat: [_NoLeafClover: Set minecraft:overworld to time marker minecraft:night]
+[15:41:35] [Server thread/INFO]: the gods are displeased...
+[15:41:38] [Server thread/INFO]: _NoLeafClover issued server command: /time set night
+[15:41:38] [Server thread/INFO]: System chat: [_NoLeafClover: Set minecraft:overworld to time marker minecraft:night]
+[15:41:42] [Async Chat Thread - #1/INFO]: <_NoLeafClover> dasdasd aw
+[15:41:42] [Server thread/INFO]: _NoLeafClover appeased the gods
+[15:41:58] [Server thread/INFO]: System chat: Stopping the server
+[15:41:58] [Server thread/INFO]: Stopping server
+[15:41:58] [Server thread/INFO]: [sleep-spell-plugin] Disabling sleep-spell-plugin v1.0-SNAPSHOT
+[15:41:58] [Server thread/INFO]: Saving players
+[15:41:59] [Server thread/INFO]: _NoLeafClover lost connection: Disconnected
+[15:41:59] [Server thread/INFO]: Saving worlds
+[15:41:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Saved 702 block chunks, 702 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.26s
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[15:41:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[15:41:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[15:41:59] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[15:41:59] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[15:41:59] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[15:41:59] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[15:41:59] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
