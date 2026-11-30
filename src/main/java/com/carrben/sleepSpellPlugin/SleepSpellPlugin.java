@@ -1,13 +1,9 @@
 package com.carrben.sleepSpellPlugin;
 
-import com.carrben.sleepSpellPlugin.listeners.BedListener;
-import com.carrben.sleepSpellPlugin.listeners.ChatListener;
-import com.carrben.sleepSpellPlugin.listeners.ConnectionListener;
 import io.papermc.paper.event.player.AsyncChatEvent;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.serializer.plain.PlainTextComponentSerializer;
 import org.bukkit.Bukkit;
-import org.bukkit.GameRule;
 import org.bukkit.GameRules;
 import org.bukkit.World;
 import org.bukkit.entity.Player;
@@ -29,9 +25,6 @@ public final class SleepSpellPlugin extends JavaPlugin implements Listener {
 
         // Plugin startup logic
         System.out.println("Sleep Spell Plugin Initialized");
-        getServer().getPluginManager().registerEvents(new ConnectionListener(), this);
-        getServer().getPluginManager().registerEvents(new ChatListener(), this);
-        getServer().getPluginManager().registerEvents(new BedListener(), this);
         getServer().getPluginManager().registerEvents(this, this);
 
 
